@@ -1,1 +1,2 @@
 # date | map | mode | score | name
+2026-05-15 | daily-1 | SURVIVE_WAVES | 9 | OEM
