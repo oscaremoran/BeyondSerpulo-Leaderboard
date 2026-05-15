@@ -2,7 +2,7 @@ name: Process leaderboard submissions
 
 on:
   issues:
-    types: [opened, labeled]
+    types: [opened, edited, reopened]
 
 permissions:
   contents: write
@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   process:
-    if: contains(github.event.issue.labels.*.name, 'score')
+    if: startsWith(github.event.issue.title, '[score]')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
